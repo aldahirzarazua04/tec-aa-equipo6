@@ -2,7 +2,7 @@
 
 Qué problema resuelve (2 líneas).
 
-- App publicada: (pega aquí la URL de share.streamlit.io)
+- App publicada: (https://tec-aa-equipo6.streamlit.app/)
 - Python: 3.13
 
 ## Cómo ejecutarlo en tu computadora

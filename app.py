@@ -621,7 +621,7 @@ st.html(f"""
     </div>
     <span style="width:1px;height:36px;background:rgba(255,255,255,.22);"></span>
     <div style="display:flex;flex-direction:column;gap:3px;">
-      <span style="font-size:10px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#A9C4E4;">Tablero de inventario</span>
+      <span style="font-size:10px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#A9C4E4;">Tablero de inventario - Equipo 6 - Nexxus Consulting</span>
       <span style="font-size:19px;font-weight:700;">Movimiento de Inventario - DanuStore</span>
     </div>
   </div>
